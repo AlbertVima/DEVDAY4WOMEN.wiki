@@ -5,4 +5,4 @@ La de cancha.java es la que representa el espacio donde se produce una serie de 
 El archivo pelota.java es la que se crea el objeto y el cual le permite moverse mediante posicionamiento y con una cierta velocidad, con java 2D.
 En el archivo raqueta.java es la creación de las dimensiones de la barra que hace referencia a una raqueta igual con un posicionamiento como lo fue la pelota, que igual sea capas de desplazarse para que la pelota pueda rebotar en ella.
    IMG....
-![IMG Tenis](https://mega.nz/#!pcoyHD4C!HwT7kfKhHFVGaoCNXZreCUvbe3XmBxp8qTicTkFCxmo)
+![](http://uploadpie.com/V2sIs)
